@@ -1,36 +1,27 @@
-Hi 👋 I'm Alok Awale
+# Alok Awale
 
-Full Stack Developer | Hackathon Builder
+**Full-stack developer · Computer Science (AI & ML) · Class of 2027**
 
-I build scalable web applications using React, Node.js and Machine Learning systems.
+I build web applications and co-founded Coffee & Charm Cafe in Miraj, India. At the café, I work on software for QR ordering, billing and inventory. One problem I’m tackling is how to alert staff to a new order when the Android app is closed.
 
-Tech Stack
+## Selected projects
 
-Frontend
-React
-TypeScript
-HTML
-CSS
+### [BrandBuddy](https://github.com/awalealok/Brand-Buddy-Nexora-)
 
-Backend
-Node.js
-Express
+A review tool for marketing teams. It checks copy against approved brand guidelines, highlights the exact phrases that need attention and shows the evidence behind each suggestion. Reviewers can accept, reject or override findings.
 
-Database
-MongoDB
+### [Doc Verify](https://github.com/awalealok/Doc-Verify)
 
-AI/ML
-Python
-Scikit-learn
-FastAPI
+A Smart India Hackathon prototype for academic document verification. I used Next.js and TypeScript to build separate dashboards for students, institutes, employers, government users and administrators.
 
-Projects
+### [Interactive Web Tools](https://github.com/awalealok/Interactive-Web-Tools)
 
-GSA – AI Stock Optimization System
-Full-stack system with ML demand prediction
+A collection of small browser tools built with vanilla JavaScript. The color palette generator picks contrasting text for each swatch so the color codes stay readable.
 
-Doc-Verify – Document Authenticity Validator
-SIH project for academic document verification
+## Technologies
 
-Interactive Web Tools
-Educational tools website with multiple utilities
+| Area | Tools |
+| --- | --- |
+| Frontend | TypeScript, React, Next.js, HTML, CSS |
+| Backend and data | Node.js, Express, FastAPI, MongoDB |
+| Machine learning | Python, scikit-learn |
