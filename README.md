@@ -4,19 +4,19 @@
 
 I build web applications and co-founded Coffee & Charm Cafe in Miraj, India. At the café, I work on software for QR ordering, billing and inventory. One problem I’m tackling is how to alert staff to a new order when the Android app is closed.
 
-## Selected projects
+## Featured hackathon projects
 
-### [BrandBuddy](https://github.com/awalealok/Brand-Buddy-Nexora-)
+### [SIH · Doc Verify](https://github.com/awalealok/Doc-Verify)
 
-A review tool for marketing teams. It checks copy against approved brand guidelines, highlights the exact phrases that need attention and shows the evidence behind each suggestion. Reviewers can accept, reject or override findings.
+A Smart India Hackathon prototype for academic document verification. Separate Next.js and TypeScript dashboards support students, institutes, employers, government users and administrators.
 
-### [Doc Verify](https://github.com/awalealok/Doc-Verify)
+### [GSA · AI Stock Optimization](https://github.com/awalealok/GSA-hackthon)
 
-A Smart India Hackathon prototype for academic document verification. I used Next.js and TypeScript to build separate dashboards for students, institutes, employers, government users and administrators.
+An inventory planning tool that uses machine learning to forecast demand and help teams decide how much stock to keep on hand.
 
-### [Interactive Web Tools](https://github.com/awalealok/Interactive-Web-Tools)
+### [CodeNova · Inkloom AI](https://github.com/awalealok/CodeNova)
 
-A collection of small browser tools built with vanilla JavaScript. The color palette generator picks contrasting text for each swatch so the color codes stay readable.
+A brand review tool that checks marketing copy against approved guidelines. It highlights specific phrases, shows supporting evidence and lets reviewers accept, reject or override each finding.
 
 ## Technologies
 
